@@ -1,5 +1,8 @@
 * [[Tools]]
+* [[Serious magic]]
 * [[Basic types]]
 * [[Interfaces]]
 * [[Generics]]
 * [[String interpolation]]
+* [[Mapped types]]
+* [[Narrowing]]
