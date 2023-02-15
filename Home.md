@@ -8,4 +8,6 @@
 * [[Spreading]]
 * [[String interpolation]]
 * [[Mapped types]]
+* [[Union types]]
+* [[Utility types]]
 * [[Narrowing]]
