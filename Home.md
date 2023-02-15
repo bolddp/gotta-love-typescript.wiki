@@ -2,6 +2,7 @@
 * [[Serious magic]]
 * [[Basic types]]
 * [[Interfaces]]
+* [[Optionals]]
 * [[Generics]]
 * [[String interpolation]]
 * [[Mapped types]]
