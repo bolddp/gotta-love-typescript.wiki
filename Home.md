@@ -1,3 +1,5 @@
+DISCLAIMER! This is not only about how awesome Typescript is in itself, some of it is courtesy of Javascript (but with better typing, of course...)
+
 * [[Tools]]
 * [[Serious magic]]
 * [[Basic types]]
