@@ -1,2 +1,2 @@
-[[Basic types]]
-[[String interpolation]]
+* [[Basic types]]
+* [[String interpolation]]
