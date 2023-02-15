@@ -1,2 +1,5 @@
+* [[Tools]]
 * [[Basic types]]
+* [[Interfaces]]
+* [[Generics]]
 * [[String interpolation]]
