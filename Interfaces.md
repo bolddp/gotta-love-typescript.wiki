@@ -1,3 +1,5 @@
+Turns into 0 (zero) lines of code, they're only contracts
+
 ## Pretty straightforward
 
 ```ts
