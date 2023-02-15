@@ -20,4 +20,14 @@ export const me: Person = {
         houseNumber: '9'
     }
 }
+
+// Inline is fine if it suits the situation
+interface PersonWithInlineAddress {
+    firstName: string;
+    lastName: string;
+    address: {
+        streetName: string;
+        houseNumber: string;
+    }
+}
 ```
